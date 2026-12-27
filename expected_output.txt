@@ -1,0 +1,34 @@
+K (number of blocks) 17451
+numerator of q + sum(R_j - 1) equals f: True
+denominator [q - 994, 1; q - 244, 1; q - 126, 1; q - 76, 1; q - 65, 1; q - 2, 1]
+vertices 328575
+f irreducible True | polgalois [7, 1, 1, "C(7) = 7"]
+field isomorphic to polsubcyclo(29,7): True
+automorphisms of Q[x]/(f): 7
+roots [32.518, 66.678, 162.602, 169.654, 301.751, 382.065, 391.733]
+distinct block types: 30 of 30 triples
+graph-based (MCS+PEO) A,B == closed form for all types: OK
+brute-force A,B on tiny blocks q=1..6: OK [(0, [2]), (0, [3]), (1, [3]), (0, [2, 3]), (1, [3, 4]), (2, [4, 5]), (1, [2, 3])]
+[[0, [2], 2], [1, [3, 4], 1]] n = 10 10   equal: True
+[[0, [2, 3], 1], [1, [3], 1], [0, [2], 1]] n = 10 10   equal: True
+[[2, [4, 5], 1], [0, [3], 1]] n = 10 10   equal: True
+[[1, [3, 4], 1], [0, [2, 4], 1], [0, [2], 1]] n = 13 13   equal: True
+[[1, [2, 3], 1], [0, [3], 2]] n = 10 10   equal: True
+small instances: brute force == pipeline  OK
+f = x^7 - 1507*x^6 + 909921*x^5 - 281385035*x^4 + 47292141035*x^3 - 4221090589521*x^2 + 179035412755507*x - 2701261863830401
+[1] irreducible over Q: OK
+[2] factor degrees of f over Q(alpha): [1, 1, 1, 1, 1, 1, 1]
+    -> Q(alpha) is normal of degree 7, Gal = group of order 7 = Z/7Z: OK
+[3] polgalois: [7, 1, 1, "C(7) = 7"]
+[4] polsubcyclo(29,7) = x^7 + x^6 - 12*x^5 - 7*x^4 + 28*x^3 + 14*x^2 - 9*x + 1  nfisisom nonzero: True
+    field discriminant = 594823321 = 29^6 ? True
+[5] poldisc(f) square: True  factor: [2, 42; 3, 42; 5, 42; 17, 4; 29, 6; 191, 2; 7481, 2]
+[6] Frobenius cycle types for unramified p among first 3000 primes: {(7,): 2559, (1, 1, 1, 1, 1, 1, 1): 434}
+[7] p splits completely <=> p^4 = 1 mod 29 (subgroup of order 4 of (Z/29)^*, index 7): mismatches = []
+ALL GALOIS CHECKS OK
+K = 17451  vertices = 328575
+deg D = 6  deg N = 7  lc(N) = 1
+non-linear factors of N: [(x^7 - 1507*x^6 + 909921*x^5 - 281385035*x^4 + 47292141035*x^3 - 4221090589521*x^2 + 179035412755507*x - 2701261863830401, 1)]
+total degree = 328575  min/max linear root = 0 17450  all linear roots integers >= 0: True
+factored P_G matches direct formula at q in {1000, 20000, 400000}: OK
+P_G(q) = prod (q-a)^m over 17451 distinct integer roots  *  f(q)
